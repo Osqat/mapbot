@@ -1,0 +1,1 @@
+{"packetId":1,"responses":[{"data":{"response":{"@class":".LogEventResponse","scriptData":{"error":"Could not retrieve record with code ZZZZZZZZ"}},"success":true,"reasonCode":null},"status":200}]}
